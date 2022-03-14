@@ -4,7 +4,6 @@
 ### Christmas Tree
 
 '''
-
 def christmasTree(n):
   a=n-1
   b=1
@@ -20,7 +19,6 @@ def christmasTree(n):
     print()
 
 christmasTree(5)
-
 '''
 
 This code will print a tree that looks like:
